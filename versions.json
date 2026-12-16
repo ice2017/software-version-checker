@@ -1,15 +1,15 @@
 {
     "chrome": {
-        "version": "160.0.8195.19",
-        "date": "2026/12/09"
+        "version": "159.0.8154.60",
+        "date": "2026/12/15"
     },
     "edge": {
         "version": "159.0.4402.55",
         "date": "2026/12/10"
     },
     "bandizip": {
-        "version": "8.0",
-        "date": "2026/12/10"
+        "version": "8.01",
+        "date": "2026/12/16"
     },
     "acrobat_reader": {
         "version": "26.001.21529",
